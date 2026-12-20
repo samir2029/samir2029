@@ -42,7 +42,8 @@ I'm an aspiring developer interested in cybersecurity, programming, and secure s
 | Programming | Java, C, Python |
 | Operating Systems | Linux fundamentals |
 | Development Tools | Git, GitHub, VS Code |
-| Cybersecurity | Secure coding, networking, defensive security |
+| Web Development| HTML, CSS, JavaScript | 
+| Cybersecurity |
 
 ## Areas of Interest
 
